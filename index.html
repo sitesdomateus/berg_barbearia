@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Berg Barbearia | Desde 1990 cuidando do seu estilo | Teresina</title>
+<meta name="description" content="Barbearia no São Cristóvão, Teresina. Cortes, barba e tratamentos capilares desde 1990. Segunda a sábado, das 9h às 19h30. Agende pelo WhatsApp.">
+<meta property="og:title" content="Berg Barbearia | Desde 1990">
+<meta property="og:description" content="Cortes, barba e tratamentos capilares no São Cristóvão, Teresina. Agende pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="fotos/capa.jpg">
+<meta name="theme-color" content="#0b0b0b">
+<!-- ⚠️ VERSÃO DE DEMONSTRAÇÃO: esta linha esconde o site do Google. APAGAR quando o cliente aprovar. -->
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BarberShop",
+  "name": "Berg Barbearia",
+  "foundingDate": "1990",
+  "telephone": "+55-86-3236-9141",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Vilmary, 2941 - São Cristóvão",
+    "addressLocality": "Teresina",
+    "addressRegion": "PI",
+    "postalCode": "64051-120",
+    "addressCountry": "BR"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "09:00",
+    "closes": "19:30"
+  }],
+  "paymentAccepted": "Cartão de crédito, Cartão de débito, Pagamento por aproximação",
+  "sameAs": ["https://www.instagram.com/bergbarbeariaoficial/"]
+}
+</script>
+
+<style>
+:root{
+  --preto:#0b0b0b; --grafite:#151515; --carvao:#1d1d1d; --linha:#2b2b2b;
+  --vermelho:#c8102e; --vermelho-claro:#e3283f; --osso:#f2efe9; --cinza:#a19d96;
+  --verde:#1fa04a; --raio:6px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--preto);color:var(--osso);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:900;line-height:1.02;letter-spacing:-.01em}
+.container{width:min(1160px,100% - 36px);margin-inline:auto}
+.secao{padding:clamp(70px,10vw,110px) 0}
+.olho{font-size:.75rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--vermelho-claro);margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.olho::before{content:"";width:28px;height:2px;background:var(--vermelho)}
+.secao h2{font-size:clamp(2.4rem,5.5vw,3.8rem);margin-bottom:16px}
+.secao h2 em{color:var(--vermelho-claro);font-style:italic}
+.intro{color:var(--cinza);font-size:1.08rem;max-width:580px}
+.i{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* Faixa de barbeiro (listras) */
+.listras{height:10px;background:repeating-linear-gradient(-45deg,var(--vermelho) 0 14px,var(--osso) 14px 28px,#1c3f94 28px 42px,var(--osso) 42px 56px)}
+
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:var(--raio);font-weight:800;text-decoration:none;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase;border:2px solid transparent;transition:transform .15s,background .15s,color .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px}
+.btn-vermelho{background:var(--vermelho);color:#fff}
+.btn-vermelho:hover{background:var(--vermelho-claro)}
+.btn-zap{background:var(--verde);color:#fff}
+.btn-contorno{border-color:rgba(242,239,233,.35);color:var(--osso)}
+.btn-contorno:hover{border-color:var(--osso);background:var(--osso);color:var(--preto)}
+
+.foto{position:relative;overflow:hidden;border-radius:var(--raio);background:repeating-linear-gradient(135deg,rgba(200,16,46,.07) 0 12px,transparent 12px 24px),var(--grafite);border:1px solid var(--linha)}
+.foto::before{content:attr(data-rotulo);position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:16px;color:rgba(242,239,233,.4);font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* Topo */
+.topo{position:sticky;top:0;z-index:50;background:rgba(11,11,11,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+.topo .container{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.marca{text-decoration:none;display:flex;align-items:center;gap:12px}
+.escudo{width:34px;height:40px;background:var(--osso);clip-path:polygon(0 0,100% 0,100% 72%,50% 100%,0 72%);display:grid;place-items:center;flex:none}
+.escudo span{font-family:'Playfair Display',serif;font-weight:900;color:var(--vermelho);font-size:1.3rem;margin-top:-6px}
+.marca-texto{display:flex;flex-direction:column;line-height:1}
+.marca-nome{font-family:'Manrope',sans-serif;font-weight:800;font-size:1.55rem;letter-spacing:.06em}
+.marca-sub{font-size:.6rem;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--cinza);margin-top:3px}
+.topo nav ul{display:flex;gap:30px;list-style:none}
+.topo nav a{text-decoration:none;font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:var(--cinza)}
+.topo nav a:hover{color:var(--osso)}
+.topo .btn{padding:11px 18px;font-size:.8rem;white-space:nowrap}
+@media(max-width:880px){.topo nav{display:none}}
+@media(max-width:420px){.marca-sub{display:none}.topo .btn{padding:10px 14px}}
+
+/* Capa */
+.hero{position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr 1fr;min-height:min(86vh,740px)}
+.hero-texto{padding:clamp(56px,8vw,96px) 0;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.status{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;border:1px solid var(--linha);background:var(--grafite);padding:8px 16px;border-radius:999px;font-size:.88rem;font-weight:700;margin-bottom:28px}
+.ponto{width:9px;height:9px;border-radius:50%;background:var(--cinza)}
+.status.aberto .ponto{background:#3ddc6b;box-shadow:0 0 0 4px rgba(61,220,107,.2)}
+.status.fechado .ponto{background:var(--vermelho-claro)}
+.desde{font-size:.8rem;font-weight:800;letter-spacing:.4em;text-transform:uppercase;color:var(--cinza);margin-bottom:10px}
+.hero h1{font-size:clamp(3rem,7vw,5.6rem);max-width:10ch}
+.hero h1 em{color:var(--vermelho-claro)}
+.hero-sub{color:var(--cinza);font-size:clamp(1.05rem,1.5vw,1.2rem);max-width:440px;margin:22px 0 34px}
+.hero-botoes{display:flex;flex-wrap:wrap;gap:12px}
+.nota-google{display:inline-flex;align-items:center;gap:12px;margin-top:40px;text-decoration:none;color:var(--cinza);font-size:.92rem}
+.nota-google strong{font-family:'Playfair Display',serif;font-size:1.9rem;color:var(--osso);line-height:1}
+.estrelas{color:#f2c14e;letter-spacing:2px}
+.hero-foto-wrap{position:relative;margin-right:calc((100vw - min(1160px,100vw - 36px)) / -2)}
+.hero-foto-wrap .foto{position:absolute;inset:0;border-radius:0;border:0;border-left:1px solid var(--linha)}
+.hero-foto-wrap::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--preto) 0%,transparent 30%);pointer-events:none}
+.selo-anos{position:absolute;left:-60px;bottom:60px;z-index:3;width:150px;height:150px;border-radius:50%;background:var(--vermelho);display:grid;place-items:center;text-align:center;box-shadow:0 20px 40px rgba(0,0,0,.5);transform:rotate(-8deg)}
+.selo-anos strong{display:block;font-family:'Playfair Display',serif;font-size:3.2rem;line-height:.9}
+.selo-anos span{font-size:.68rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr;min-height:0}
+  .hero-foto-wrap{margin:0;height:340px}
+  .hero-foto-wrap::after{background:linear-gradient(180deg,var(--preto) 0%,transparent 30%)}
+  .selo-anos{left:16px;bottom:auto;top:-40px;width:120px;height:120px}
+  .selo-anos strong{font-size:2.5rem}
+}
+
+/* Números */
+.numeros{background:var(--grafite);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.numeros .container{display:grid;grid-template-columns:repeat(4,1fr)}
+.num{padding:30px 16px;text-align:center;border-left:1px solid var(--linha)}
+.num:first-child{border-left:0}
+.num strong{display:block;font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,2.8rem);line-height:1.1}
+.num span{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza)}
+@media(max-width:700px){.numeros .container{grid-template-columns:1fr 1fr}.num:nth-child(3){border-left:0}.num:nth-child(n+3){border-top:1px solid var(--linha)}}
+
+/* Serviços */
+.servicos{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--linha);border:1px solid var(--linha);margin-top:48px;border-radius:var(--raio);overflow:hidden}
+.servico{background:var(--preto);padding:34px 28px;transition:background .2s;position:relative}
+.servico:hover{background:var(--grafite)}
+.servico:hover .s-num{color:var(--vermelho-claro)}
+.s-num{font-family:'Playfair Display',serif;font-style:italic;color:var(--linha);font-size:3rem;line-height:1;margin-bottom:20px;transition:color .2s}
+.servico svg{width:34px;height:34px;color:var(--vermelho-claro);margin-bottom:16px}
+.servico h3{font-size:1.7rem;margin-bottom:10px}
+.servico p{color:var(--cinza);font-size:.95rem}
+.servicos-cta{margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:24px 28px;border:1px dashed var(--linha);border-radius:var(--raio)}
+.servicos-cta p{color:var(--cinza)}
+.servicos-cta strong{color:var(--osso)}
+@media(max-width:960px){.servicos{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.servicos{grid-template-columns:1fr}}
+
+/* Como agendar */
+.agendar{background:var(--osso);color:var(--preto)}
+.agendar .olho{color:var(--vermelho)}
+.agendar .intro{color:#5b5750}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px;counter-reset:p}
+.passo{border-top:3px solid var(--preto);padding-top:22px}
+.passo::before{counter-increment:p;content:"0" counter(p);font-family:'Playfair Display',serif;font-weight:900;font-size:3.4rem;color:var(--vermelho);line-height:1;display:block;margin-bottom:10px}
+.passo h3{font-size:1.6rem;margin-bottom:6px}
+.passo p{color:#5b5750}
+.agendar .btn{margin-top:44px}
+@media(max-width:760px){.passos{grid-template-columns:1fr}}
+
+/* Equipe / galeria */
+.galeria{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:12px;margin-top:48px}
+.galeria .foto:first-child{grid-row:span 2}
+@media(max-width:760px){.galeria{grid-template-columns:1fr 1fr;grid-template-rows:260px 170px 170px}.galeria .foto:first-child{grid-column:span 2;grid-row:span 1}}
+.difs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.dif{background:var(--grafite);border:1px solid var(--linha);border-radius:var(--raio);padding:22px}
+.dif svg{width:26px;height:26px;color:var(--vermelho-claro);margin-bottom:12px}
+.dif h3{font-family:'Manrope',sans-serif;font-weight:800;font-size:1rem;margin-bottom:4px}
+.dif p{color:var(--cinza);font-size:.9rem;line-height:1.45}
+@media(max-width:960px){.difs{grid-template-columns:1fr 1fr}}
+@media(max-width:500px){.difs{grid-template-columns:1fr}}
+
+/* Avaliação */
+.avaliacao{background:var(--vermelho);text-align:center}
+.avaliacao .olho{color:#fff;justify-content:center}
+.avaliacao .olho::before{background:#fff}
+.nota-grande{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(6rem,16vw,10rem);line-height:.9}
+.avaliacao .estrelas{color:#fff;font-size:1.8rem;display:block;margin:10px 0}
+.avaliacao p{font-size:1.15rem;font-weight:700;margin-bottom:28px}
+.avaliacao .btn{background:var(--preto);color:#fff}
+
+/* Horário e local */
+.info-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:20px;margin-top:48px}
+.cartao{background:var(--grafite);border:1px solid var(--linha);border-radius:var(--raio);padding:30px}
+.cartao h3{font-size:1.8rem;margin-bottom:16px}
+.horarios{width:100%;border-collapse:collapse}
+.horarios td{padding:11px 10px;border-bottom:1px solid var(--linha)}
+.horarios td:last-child{text-align:right;font-weight:700}
+.horarios tr.hoje td{background:rgba(200,16,46,.18)}
+.horarios .fechado{color:var(--vermelho-claro)}
+.nota-hor{margin-top:16px;color:var(--cinza);font-size:.9rem}
+.contatos{display:grid;gap:16px;margin-bottom:22px}
+.contato{display:flex;gap:12px;align-items:flex-start}
+.contato svg{flex:none;width:22px;height:22px;color:var(--vermelho-claro);margin-top:2px}
+.contato strong{display:block}
+.contato a,.contato span{color:var(--cinza);text-decoration:none}
+.contato a:hover{color:var(--osso)}
+.mapa{border-radius:var(--raio);overflow:hidden;margin-top:22px;background:var(--carvao)}
+.mapa iframe{width:100%;height:280px;border:0;display:block;filter:grayscale(.4)}
+@media(max-width:860px){.info-grid{grid-template-columns:1fr}}
+
+/* Chamada final */
+.chamada{text-align:center;padding:clamp(70px,10vw,110px) 0}
+.chamada h2{font-size:clamp(2.6rem,7vw,4.8rem);margin-bottom:12px}
+.chamada h2 em{color:var(--vermelho-claro)}
+.chamada p{color:var(--cinza);font-size:1.12rem;margin-bottom:32px}
+.chamada .hero-botoes{justify-content:center}
+
+footer{background:#050505;border-top:1px solid var(--linha);color:var(--cinza);padding:44px 0 100px;font-size:.9rem}
+footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-end}
+footer .marca{margin-bottom:14px;color:var(--osso)}
+footer a{text-decoration:none}
+footer a:hover{color:var(--osso)}
+.credito{font-size:.8rem;opacity:.7}
+
+.zap-flutuante{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--verde);color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .15s}
+.zap-flutuante:hover{transform:scale(1.07)}
+.zap-flutuante svg{width:30px;height:30px}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="container">
+    <a class="marca" href="#inicio" aria-label="Berg Barbearia, início">
+      <span class="escudo"><span>B</span></span>
+      <span class="marca-texto"><span class="marca-nome">BERG</span><span class="marca-sub">Barbearia · desde 1990</span></span>
+    </a>
+    <nav aria-label="Menu principal">
+      <ul>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#agendar">Agendar</a></li>
+        <li><a href="#equipe">Equipe</a></li>
+        <li><a href="#horario">Horário</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-vermelho" href="https://wa.me/5586999961450?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20agendamento." target="_blank" rel="noopener">Agendar</a>
+  </div>
+</header>
+<div class="listras" aria-hidden="true"></div>
+
+<main>
+
+<!-- CAPA -->
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div class="hero-texto">
+      <p class="status" id="status"><span class="ponto"></span><span id="status-texto">Segunda a sábado, 9h às 19h30</span></p>
+      <p class="desde">Desde 1990</p>
+      <h1>Cuidando do seu <em>estilo</em>.</h1>
+      <p class="hero-sub">Cortes, barba e tratamentos capilares no São Cristóvão, em Teresina. Mais de 35 anos de tesoura, navalha e cadeira cheia.</p>
+      <div class="hero-botoes">
+        <a class="btn btn-zap" href="https://wa.me/5586999961450?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20agendamento." target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Agendar horário
+        </a>
+        <a class="btn btn-contorno" href="https://www.google.com/maps/dir/?api=1&destination=Berg+Barbearia,+Av.+Vilmary,+2941,+Teresina+-+PI" target="_blank" rel="noopener">Como chegar</a>
+      </div>
+      <a class="nota-google" href="https://www.google.com/maps/search/?api=1&query=Berg+Barbearia+Av.+Vilmary+2941+Teresina" target="_blank" rel="noopener">
+        <strong>4,8</strong><span class="estrelas" aria-hidden="true">★★★★★</span><span>330 avaliações no Google</span>
+      </a>
+    </div>
+    <div class="hero-foto-wrap">
+      <!-- 📷 fotos/capa.jpg (foto da equipe ou de um corte, na vertical) -->
+      <figure class="foto" data-rotulo="Foto da equipe ou de um corte"><img src="fotos/capa.jpg" alt="Equipe da Berg Barbearia" onerror="this.remove()"></figure>
+      <div class="selo-anos"><div><strong>35+</strong><span>anos de<br>barbearia</span></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="numeros">
+  <div class="container">
+    <div class="num"><strong>1990</strong><span>Desde</span></div>
+    <div class="num"><strong>4,8 ★</strong><span>Nota no Google</span></div>
+    <div class="num"><strong>330</strong><span>Avaliações</span></div>
+    <div class="num"><strong>6 mil+</strong><span>No Instagram</span></div>
+  </div>
+</div>
+
+<!-- SERVIÇOS -->
+<!-- ✏️ Quando tiver a tabela de preços, os valores entram aqui -->
+<section class="secao" id="servicos">
+  <div class="container">
+    <p class="olho">Serviços</p>
+    <h2>Do corte à barba, <em>do jeito certo</em></h2>
+    <p class="intro">Profissionais experientes pra deixar o visual em dia, do clássico ao moderno.</p>
+
+    <div class="servicos">
+      <div class="servico">
+        <div class="s-num">01</div>
+        <svg class="i" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></svg>
+        <h3>Cortes</h3>
+        <p>Do degradê ao social, com acabamento caprichado.</p>
+      </div>
+      <div class="servico">
+        <div class="s-num">02</div>
+        <svg class="i" viewBox="0 0 24 24"><path d="M12 3c-4 0-7 2.5-7 6v3c0 4 3 9 7 9s7-5 7-9V9c0-3.5-3-6-7-6Z"/><path d="M8 14c1.2 1.3 2.5 2 4 2s2.8-.7 4-2"/></svg>
+        <h3>Barba</h3>
+        <p>Desenho, alinhamento e acabamento na navalha.</p>
+      </div>
+      <div class="servico">
+        <div class="s-num">03</div>
+        <svg class="i" viewBox="0 0 24 24"><path d="M12 2v6M12 22v-6M4.93 4.93l4.24 4.24M14.83 14.83l4.24 4.24M2 12h6M22 12h-6M4.93 19.07l4.24-4.24M14.83 9.17l4.24-4.24"/></svg>
+        <h3>Tratamentos capilares</h3>
+        <p>Cuidados pra manter cabelo e couro cabeludo saudáveis.</p>
+      </div>
+      <div class="servico">
+        <div class="s-num">04</div>
+        <svg class="i" viewBox="0 0 24 24"><path d="M9 2h6v4H9z"/><path d="M8 6h8l1 4v10a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V10Z"/><path d="M7 13h10"/></svg>
+        <h3>Produtos</h3>
+        <p>Produtos pra cabelo e barba, pra manter o resultado em casa.</p>
+      </div>
+    </div>
+
+    <div class="servicos-cta">
+      <p><strong>Quer saber os valores?</strong> Chama no WhatsApp que a gente te passa e já reserva seu horário.</p>
+      <a class="btn btn-vermelho" href="https://wa.me/5586999961450?text=Ol%C3%A1!%20Vim%20pelo%20site.%20Pode%20me%20passar%20os%20valores%3F" target="_blank" rel="noopener">Ver valores</a>
+    </div>
+  </div>
+</section>
+
+<!-- COMO AGENDAR -->
+<section class="secao agendar" id="agendar">
+  <div class="container">
+    <p class="olho">Como agendar</p>
+    <h2>Seu horário garantido em 3 passos</h2>
+    <p class="intro">Trabalhamos com agendamento, então você chega e já senta na cadeira, sem fila.</p>
+    <div class="passos">
+      <div class="passo"><h3>Chama no WhatsApp</h3><p>Clica no botão e manda a mensagem. Ela já vai prontinha.</p></div>
+      <div class="passo"><h3>Escolhe o horário</h3><p>Diz o serviço, o dia e o horário que fica melhor pra você.</p></div>
+      <div class="passo"><h3>É só chegar</h3><p>No horário marcado, sua cadeira está te esperando.</p></div>
+    </div>
+    <a class="btn btn-zap" href="https://wa.me/5586999961450?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20agendamento." target="_blank" rel="noopener">
+      <svg class="i" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Agendar agora
+    </a>
+  </div>
+</section>
+
+<!-- EQUIPE E AMBIENTE -->
+<section class="secao" id="equipe">
+  <div class="container">
+    <p class="olho">Equipe e ambiente</p>
+    <h2>Gente boa de <em>tesoura</em></h2>
+    <p class="intro">Uma equipe grande e experiente, num espaço pensado pra você relaxar enquanto cuida do visual.</p>
+    <!-- 📷 fotos/equipe.jpg, fotos/corte.jpg, fotos/barba.jpg, fotos/ambiente.jpg, fotos/produtos.jpg -->
+    <div class="galeria">
+      <figure class="foto" data-rotulo="Foto da equipe"><img src="fotos/equipe.jpg" alt="Equipe da Berg Barbearia" loading="lazy" onerror="this.remove()"></figure>
+      <figure class="foto" data-rotulo="Foto de um corte"><img src="fotos/corte.jpg" alt="Corte de cabelo" loading="lazy" onerror="this.remove()"></figure>
+      <figure class="foto" data-rotulo="Foto de uma barba"><img src="fotos/barba.jpg" alt="Barba feita" loading="lazy" onerror="this.remove()"></figure>
+      <figure class="foto" data-rotulo="Foto do ambiente"><img src="fotos/ambiente.jpg" alt="Ambiente da barbearia" loading="lazy" onerror="this.remove()"></figure>
+      <figure class="foto" data-rotulo="Foto dos produtos"><img src="fotos/produtos.jpg" alt="Produtos" loading="lazy" onerror="this.remove()"></figure>
+    </div>
+
+    <div class="difs">
+      <div class="dif"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></svg><h3>Com hora marcada</h3><p>Sem fila e sem espera.</p></div>
+      <div class="dif"><svg class="i" viewBox="0 0 24 24"><circle cx="16" cy="4" r="1"/><path d="m18 19 1-7-6 1"/><path d="m5 8 3-3 5.5 3-2.36 3.5"/><path d="M4.24 14.5a5 5 0 0 0 6.88 6"/><path d="M13.76 17.5a5 5 0 0 0-6.88-6"/></svg><h3>Acessível</h3><p>Entrada, banheiro e estacionamento para cadeira de rodas.</p></div>
+      <div class="dif"><svg class="i" viewBox="0 0 24 24"><path d="M9 12h.01M15 12h.01M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/></svg><h3>Pra toda a família</h3><p>Ótimo pra trazer as crianças.</p></div>
+      <div class="dif"><svg class="i" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><h3>Pague como quiser</h3><p>Crédito, débito e aproximação.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- AVALIAÇÃO -->
+<section class="secao avaliacao">
+  <div class="container">
+    <p class="olho">Quem senta na cadeira, aprova</p>
+    <div class="nota-grande">4,8</div>
+    <span class="estrelas" aria-hidden="true">★★★★★</span>
+    <p>330 avaliações no Google</p>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Berg+Barbearia+Av.+Vilmary+2941+Teresina" target="_blank" rel="noopener">Ler as avaliações</a>
+  </div>
+</section>
+
+<!-- HORÁRIO E LOCAL -->
+<section class="secao" id="horario">
+  <div class="container">
+    <p class="olho">Horário e endereço</p>
+    <h2>Passa aqui na <em>Vilmary</em></h2>
+    <div class="info-grid">
+      <div class="cartao">
+        <h3>Horário</h3>
+        <table class="horarios">
+          <tr data-dia="1"><td>Segunda</td><td>9h às 19h30</td></tr>
+          <tr data-dia="2"><td>Terça</td><td>9h às 19h30</td></tr>
+          <tr data-dia="3"><td>Quarta</td><td>9h às 19h30</td></tr>
+          <tr data-dia="4"><td>Quinta</td><td>9h às 19h30</td></tr>
+          <tr data-dia="5"><td>Sexta</td><td>9h às 19h30</td></tr>
+          <tr data-dia="6"><td>Sábado</td><td>9h às 19h30</td></tr>
+          <tr data-dia="0"><td>Domingo</td><td class="fechado">Fechado</td></tr>
+        </table>
+        <p class="nota-hor">Atendimento com hora marcada. Agende pelo WhatsApp.</p>
+      </div>
+      <div class="cartao">
+        <h3>Onde fica</h3>
+        <div class="contatos">
+          <div class="contato"><svg class="i" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><div><strong>Av. Vilmary, 2941</strong><span>São Cristóvão, Teresina - PI · CEP 64051-120</span></div></div>
+          <div class="contato"><svg class="i" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><div><strong>WhatsApp (agendamento)</strong><a href="https://wa.me/5586999961450" target="_blank" rel="noopener">(86) 99996-1450</a></div></div>
+          <div class="contato"><svg class="i" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><div><strong>Telefone</strong><a href="tel:+558632369141">(86) 3236-9141</a></div></div>
+          <div class="contato"><svg class="i" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg><div><strong>Instagram</strong><a href="https://www.instagram.com/bergbarbeariaoficial/" target="_blank" rel="noopener">@bergbarbeariaoficial</a></div></div>
+        </div>
+        <a class="btn btn-vermelho" href="https://www.google.com/maps/dir/?api=1&destination=Berg+Barbearia,+Av.+Vilmary,+2941,+Teresina+-+PI" target="_blank" rel="noopener">Abrir rota no Google Maps</a>
+        <div class="mapa">
+          <iframe title="Mapa da Berg Barbearia" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Berg+Barbearia,+Av.+Vilmary,+2941+-+S%C3%A3o+Crist%C3%B3v%C3%A3o,+Teresina+-+PI,+64051-120&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="listras" aria-hidden="true"></div>
+<section class="chamada">
+  <div class="container">
+    <h2>Tá na hora de <em>dar um tapa</em> no visual?</h2>
+    <p>Garante teu horário agora, a mensagem já vai prontinha.</p>
+    <div class="hero-botoes">
+      <a class="btn btn-zap" href="https://wa.me/5586999961450?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20agendamento." target="_blank" rel="noopener">
+        <svg class="i" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Agendar pelo WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div>
+      <a class="marca" href="#inicio"><span class="escudo"><span>B</span></span><span class="marca-texto"><span class="marca-nome">BERG</span><span class="marca-sub">Barbearia · desde 1990</span></span></a>
+      <p>Av. Vilmary, 2941 · São Cristóvão · Teresina - PI</p>
+      <p>Segunda a sábado, das 9h às 19h30</p>
+    </div>
+    <div style="text-align:right">
+      <p><a href="https://www.instagram.com/bergbarbeariaoficial/" target="_blank" rel="noopener">Instagram</a> · <a href="https://wa.me/5586999961450" target="_blank" rel="noopener">WhatsApp</a></p>
+      <p>© <span id="ano">2026</span> Berg Barbearia</p>
+      <p class="credito">Site desenvolvido por Sites do Mateus</p>
+    </div>
+  </div>
+</footer>
+
+<a class="zap-flutuante" href="https://wa.me/5586999961450?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20agendamento." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+  <svg class="i" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+</a>
+
+<script>
+// Aberto agora / Fechado agora, no horário de Teresina
+(function () {
+  var FUSO = 'America/Fortaleza';
+  var HORARIO = {0:null, 1:[9,19.5], 2:[9,19.5], 3:[9,19.5], 4:[9,19.5], 5:[9,19.5], 6:[9,19.5]};
+  var NOMES = ['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  var p = {};
+  new Intl.DateTimeFormat('en-US', {timeZone:FUSO, weekday:'short', hour:'2-digit', minute:'2-digit', hourCycle:'h23'})
+    .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+  var dia = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday);
+  var hora = (+p.hour % 24) + (+p.minute) / 60;
+  function h(n) { var hh = Math.floor(n), mm = Math.round((n - hh) * 60); return hh + 'h' + (mm ? mm : ''); }
+  var hoje = HORARIO[dia], texto, classe;
+  if (hoje && hora >= hoje[0] && hora < hoje[1]) { classe = 'aberto'; texto = 'Aberto agora · até ' + h(hoje[1]); }
+  else {
+    classe = 'fechado';
+    if (hoje && hora < hoje[0]) texto = 'Fechado agora · abre hoje às ' + h(hoje[0]);
+    else for (var i = 1; i < 8; i++) { var d = (dia + i) % 7; if (HORARIO[d]) { texto = 'Fechado agora · abre ' + (i === 1 ? 'amanhã' : NOMES[d]) + ' às ' + h(HORARIO[d][0]); break; } }
+  }
+  document.getElementById('status').classList.add(classe);
+  document.getElementById('status-texto').textContent = texto;
+  var linha = document.querySelector('[data-dia="' + dia + '"]');
+  if (linha) linha.classList.add('hoje');
+  document.getElementById('ano').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
